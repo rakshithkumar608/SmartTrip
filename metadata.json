@@ -1,0 +1,5 @@
+{
+  "name": "Karnataka Explorer - AI Trip Planner",
+  "description": "Discover the soul of Karnataka with our AI-powered trip planner. From the ruins of Hampi to the lush hills of Coorg, plan your perfect Karnataka adventure.",
+  "requestFramePermissions": ["geolocation"]
+}
