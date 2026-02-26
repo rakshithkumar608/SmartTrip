@@ -368,17 +368,9 @@ export default function App() {
                     animate={{ opacity: 1, scale: 1 }}
                     className="relative aspect-video rounded-[2.5rem] overflow-hidden border border-zinc-800 shadow-2xl bg-zinc-900"
                   >
-                    {/* Video Background */}
-                    <video 
-                      autoPlay 
-                      loop 
-                      muted 
-                      playsInline
-                      className="w-full h-full object-cover opacity-60"
-                    >
-                      <source src="https://assets.mixkit.co/videos/preview/mixkit-waterfall-in-a-forest-with-lots-of-trees-and-rocks-4488-large.mp4" type="video/mp4" />
-                      Your browser does not support the video tag.
-                    </video>
+                   
+                      <img src="https://www.darkgreenadventures.com/wp-content/uploads/2017/01/Trip-to-Jog-falls-and-Murudeshwar-1.png" alt="image/png" />
+                   
                     
                     <div className="absolute inset-0 bg-gradient-to-t from-zinc-950/80 to-transparent" />
                     <div className="absolute bottom-8 left-8 flex items-center gap-3">
